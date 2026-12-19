@@ -112,7 +112,7 @@
                     <div class="cafe-row"><span>Iced Latte</span><span>$ 5.25</span></div>
                 </div>
             </div>
-            <img src="{{ template_asset('img/layouts/coffee.jpg') }}" alt="A cup of coffee held in one hand">
+            <img src="{{ template_asset('img/layouts/coffee.jpg') }}?v=2" alt="A cup of coffee held in one hand">
         </div>
     </section>
 

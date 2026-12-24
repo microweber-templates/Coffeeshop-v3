@@ -82,6 +82,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 <div class="cafe-page">
     <header class="cafe-header">
         <div class="cafe-wrap cafe-bar">
@@ -196,4 +197,5 @@
 })();
 </script>
 
+</div>
 @endsection
